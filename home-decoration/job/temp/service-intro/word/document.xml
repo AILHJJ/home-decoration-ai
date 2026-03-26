@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <w:body>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000013"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>通达信MCP增值服务介绍</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000003"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>通达信MCP是什么？</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>通达信MCP（</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>Model Context Protocol</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>）</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t xml:space="preserve"> 是由通达信推出的全新一代金融服务产品。它将20多年的金融数据积累与前沿的人工智能技术相结合，持开发者利用阿里云百炼、华为云、ModelScope、CherryStudio、Dify等主流大模型开发环境进行智能体（Agent）开发，从而为不同层级的用户提供</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>高效、智能的决策支持</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>，显著提升投资研究的效率与深度。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:bottom w:val="thick" w:color="020201" w:sz="4"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000003"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>产品亮点</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>✅</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>专业可靠</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：依托通达信20多年的数据积累，保证数据的准确性和及时性。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>✅</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>简单易用</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：完全基于自然语言处理技术，无需任何编程基础即可使用。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>✅</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>智能高效</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：内置超过800种选股策略，覆盖各种投资风格。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>✅</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>持续更新</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：每日分钟级行情更新，确保不错过任何重要信息。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>✅</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>未来展望</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：更多高级功能即将上线，敬请期待。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000003"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>核心优势：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>新手入门快</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：快速获取专业建议，避免信息盲区。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>高手效率高</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：提高研究效率，发现更多潜在机会。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>机构升级易</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：构建智能化投研系统，提升服务质量。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>开发创新捷</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：轻松集成专业金融数据，丰富应用功能。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="5278120" cy="2834064"/>
+            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+            <wp:docPr id="2" name="picture" descr="descript"/>
+            <wp:cNvGraphicFramePr/>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic>
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="3" name="picture" descr="descript"/>
+                    <pic:cNvPicPr/>
+                  </pic:nvPicPr>
+                  <pic:blipFill rotWithShape="1">
+                    <a:blip r:embed="rId5"/>
+                    <a:stretch/>
+                  </pic:blipFill>
+                  <pic:spPr>
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="5278120" cy="2834064"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect">
+                      <a:avLst/>
+                    </a:prstGeom>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000004"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>核心功能展示</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000005"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>1. 实时行情，一手掌握</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:left w:val="single" w:color="1E6FFF" w:sz="12"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>不再需要手动刷新多个网页，轻松一句话提问即可获取最新的市场行情数据。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>传统方式</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：打开多个软件，手动查找</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>MCP方式</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：一句话获取数据，节省大量时间</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>示例</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:ind w:leftChars="220"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>&#x201C;财富趋势今天涨了多少？&#x201D;</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:ind w:leftChars="220"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>→</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>系统查询最新精准的实时行情数据</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:ind w:leftChars="220"/>
+        <w:jc w:val="center"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="5278120" cy="1941949"/>
+            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+            <wp:docPr id="5" name="picture" descr="descript"/>
+            <wp:cNvGraphicFramePr/>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic>
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="6" name="picture" descr="descript"/>
+                    <pic:cNvPicPr/>
+                  </pic:nvPicPr>
+                  <pic:blipFill rotWithShape="1">
+                    <a:blip r:embed="rId6"/>
+                    <a:stretch/>
+                  </pic:blipFill>
+                  <pic:spPr>
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="5278120" cy="1941949"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect">
+                      <a:avLst/>
+                    </a:prstGeom>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000005"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>2. 智能选股，省时省力</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:left w:val="single" w:color="1E6FFF" w:sz="12"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>告别Excel表格筛选，使用自然语言描述你的选股条件，系统会立即返回符合条件的股票列表及技术分析报告。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>示例</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：&#x201C;帮我找市盈率低于50且近期MACD金叉的股票&#x201D;</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000005"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>3. 财务分析，一键搞定</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:left w:val="single" w:color="1E6FFF" w:sz="12"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>看不懂财报？直接提问，系统将提取关键指标，并用通俗易懂的语言呈现给你。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>示例</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：&#x201C;贵州茅台最近一年的净利润增长率是多少？&#x201D;</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="000005"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>4. 题材研究，全面深入</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:left w:val="single" w:color="1E6FFF" w:sz="12"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr/>
+        <w:t>关注特定行业的最新动态？MCP提供详细的行业主题库，包括政策影响、技术突破及头部企业的动向。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="5"/>
+        </w:numPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>示例</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：&#x201C;半导体行业最近有什么新动向？&#x201D;</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pBdr>
+          <w:bottom w:val="thick" w:color="020201" w:sz="4"/>
+        </w:pBdr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="1"/>
+        </w:rPr>
+        <w:t>结语</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr/>
+        <w:t>：通达信MCP不仅是工具，更是您身边的私人金融分析师，7×24小时随时待命，解答您的投资疑问。立即体验，开启您的智能投研之旅！</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:rPr/>
+      </w:pPr>
+    </w:p>
+    <w:sectPr w:rsidR="009E7FC9">
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1440" w:right="1797" w:bottom="1440" w:left="1797" w:header="851" w:footer="992" w:gutter="0"/>
+      <w:cols w:space="0"/>
+      <w:docGrid w:type="lines" w:linePitch="387"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

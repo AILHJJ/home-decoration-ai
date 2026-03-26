@@ -1,0 +1,2483 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpsCustomData="http://www.wps.cn/officeDocument/2013/wpsCustomData" mc:Ignorable="w14 wp14">
+  <w:body>
+    <w:p w14:paraId="C6FC2DF6">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="480" w:after="480" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="52"/>
+        </w:rPr>
+        <w:t>MCP、Workflow 与 Skill：三层架构的核心定义与能力对比</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="08EA3A53">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>在 AI 原生应用与自动化业务体系中，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>MCP、Workflow、Skill</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> 共同构成了 &#x201C;底层协议 — 执行层 — 应用层&#x201D; 的完整技术链路。三者并非互斥，而是各司其职、协同支撑业务，以下从</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>核心定义、能力边界、优缺点、适用场景</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>四个维度，形成最终完整、无歧义的正式文档。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="0" w:name="heading_0"/>
+    <w:p w14:paraId="081B893F">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="320" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:t>一、核心概念定义</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="0"/>
+    </w:p>
+    <w:bookmarkStart w:id="1" w:name="heading_1"/>
+    <w:p w14:paraId="55DE19BA">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>1. MCP（Model Communication Protocol，大模型通信协议）</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="1"/>
+    </w:p>
+    <w:p w14:paraId="2B8EDC54">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>定位</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：面向</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>大模型与外部工具交互</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>的底层统一通信规范，仅负责规定 &#x201C;如何调用工具、如何传递数据、如何返回结果&#x201D;，不参与任何业务逻辑、流程编排或决策。</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>核心职责</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="178F6235">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>统一大模型调用工具的</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>指令格式</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>（参数结构、必填项、数据类型）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="02FEDD17">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>统一工具返回的</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>数据结构</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>（成功 / 失败状态、返回字段、异常信息）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="8E304420">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>规范</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>交互规则</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>（调用超时、重试机制、权限校验方式）</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>本质</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：大模型与工具之间的 &#x201C;通用翻译器&#x201D;，解决不同工具格式不统一、大模型调用易出错的问题。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="2" w:name="heading_2"/>
+    <w:p w14:paraId="99986727">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>2. Workflow（可视化拖拽工作流）</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="2"/>
+    </w:p>
+    <w:p w14:paraId="5542D7AB">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>定位</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：基于</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>低代码 / 无代码平台</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>的可视化流程编排与执行引擎，通过 &#x201C;拖拽节点 + 配置插件 + 绑定接口&#x201D; 的方式，将业务步骤固化为固定执行链路。</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>核心职责</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="53920F7D">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>按</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>预设步骤刚性执行</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，不自主变更逻辑、不脑补、不自主选择工具</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="98D6122D">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="5"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>依赖平台</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>预先封装的节点、插件、连接器</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>实现能力，无插件则无法完成对应操作</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="A19D1750">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="6"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>支持流程监控、回溯、审计，适配高合规、高可靠场景</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>本质</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：传统自动化业务的 &#x201C;固定流水线&#x201D;，核心是 &#x201C;确定性执行&#x201D;。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="3" w:name="heading_3"/>
+    <w:p w14:paraId="A7518C9A">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>3. Skill（AI 智能任务执行单元）</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="3"/>
+    </w:p>
+    <w:p w14:paraId="B3B250D5">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>定位</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：以</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>自然语言为核心</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>的 AI 原生任务执行模块，通过文本描述完整定义任务目标、执行步骤、工具调用规则、数据处理逻辑与脚本调用方式。</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>核心职责</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="18D204CE">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="7"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>依托</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>预先定义的逻辑</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>执行，大模型仅按描述忠实落地，不自主规划新步骤</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="F73526D8">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="8"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>突破平台插件限制，可直接调用</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>脚本、命令行、第三方工具、自定义接口</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，无需平台提前封装</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3CFDC1D0">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="9"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>支持快速迭代，需求变更仅需修改自然语言描述，无需重构流程</w:t>
+      <w:br/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>本质</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：AI 时代的 &#x201C;灵活任务包&#x201D;，核心是 &#x201C;自然语言驱动、无边界扩展&#x201D;。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="4" w:name="heading_4"/>
+    <w:p w14:paraId="D47B9C9D">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="320" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:t>二、三者核心能力与优缺点对比</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="4"/>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto"/>
+        <w:tblInd w:w="0" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="dee0e3"/>
+        </w:tblBorders>
+        <w:tblLayout w:type="fixed"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2070"/>
+        <w:gridCol w:w="2070"/>
+        <w:gridCol w:w="2070"/>
+        <w:gridCol w:w="2070"/>
+      </w:tblGrid>
+      <w:tr w14:paraId="A98BF9E6">
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="DEF9D4A8">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>维度</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="FDC63DA0">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>MCP（协议层）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="A094B09E">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>Workflow（传统执行层）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="B78F602F">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>Skill（AI 执行层）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="802434D4">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="C362D390">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>核心目标</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="B6A46747">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>统一大模型与工具的交互规范，降低调用成本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="ABAC7840">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>固定步骤执行复杂业务，保障高确定性</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4B455050">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>自然语言定义任务，实现灵活高效执行</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="726054A9">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="C93C0956">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>执行逻辑</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="AB6D1F5B">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>仅规范通信，不执行任何业务操作</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2E9947C4">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>按预设链路机械执行，无自主决策</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="91AF7F0B">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>按预定义逻辑执行，大模型辅助落地</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="12AD418B">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7450BCF8">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>工具依赖</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="C938DF8A">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>适配所有需要被大模型调用的工具</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2D4EB1FA">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>依赖平台预制节点、插件、连接器</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5D601DEE">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>无平台插件限制，可调用脚本 / 命令行 / 任意工具</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="77BBFF22">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="C5C11604">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>灵活性</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="13F8E979">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>无（仅规范格式）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7ACD95C7">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>低（流程变更需重新拖拽配置）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5E3DBA11">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>极高（修改描述即可迭代）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="2043504A">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="AA03EC04">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>确定性</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="76E6B73A">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>无（不参与执行）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="69E3D67E">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>100% 确定，不跑偏、不遗漏</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="A3526626">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>较高（预定义逻辑下），复杂场景略低于 Workflow</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="B51629C1">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6790604C">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>成本与效率</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="87475939">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>无直接执行成本，仅为交互提供规范</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="8DBE0A10">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>低（无 AI 推理消耗），执行效率高</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="74CFF78B">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>中高（依赖大模型推理，消耗 Token），迭代效率高</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="434861D2">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="E549F049">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>可审计性</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1C5E622F">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>无（不参与执行）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4A766272">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>强（全流程可监控、可回溯、可审计）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7EFED24B">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>中（决策过程透明性略低）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="A87A3871">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0C30153E">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>核心优势</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="73914E88">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 工具接入一次，全场景复用</w:t>
+            <w:br/><w:t>2. 提升大模型调用稳定性</w:t><w:br/><w:t>3. 降低工具适配成本</w:t></w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6C829956">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 高稳定、高可靠，适配刚性业务</w:t>
+            <w:br/><w:t>2. 运维简单，无 AI 依赖风险</w:t><w:br/><w:t>3. 适合高合规场景</w:t></w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="F8645499">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 自然语言驱动，业务人员可自主定义</w:t>
+            <w:br/><w:t>2. 无插件限制，扩展能力无限</w:t><w:br/><w:t>3. 迭代快速，适配灵活需求</w:t></w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="B2B66E8F">
+        <w:tblPrEx/>
+        <w:trPr/>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="74983866">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:b/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>核心短板</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0EB77BCB">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 无业务执行能力，需配合上层模块</w:t>
+            <w:br/><w:t>2. 不参与流程与决策</w:t></w:r>
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2E7E2861">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 灵活性差，变更成本高</w:t>
+            <w:br/><w:t>2. 受平台插件束缚，扩展有限</w:t><w:br/><w:t>3. 无法处理自然语言类需求</w:t></w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2070" w:type="dxa"/>
+            <w:tcBorders/>
+            <w:tcMar>
+              <w:top w:w="60" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="30" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="C9EF2864">
+            <w:pPr>
+              <w:pStyle w:val="style0"/>
+              <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+              <w:ind w:left="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+                <w:sz w:val="22"/>
+              </w:rPr>
+              <w:t>1. 依赖大模型，存在少量不确定性</w:t>
+            <w:br/><w:t>2. 多 Skill 串联时容错率略低</w:t><w:br/><w:t>3. 存在 Token 消耗与执行时延</w:t></w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:bookmarkStart w:id="5" w:name="heading_5"/>
+    </w:tbl>
+    <w:p w14:paraId="38E45695">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="320" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:t>三、三者核心关系与协同逻辑</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="5"/>
+    </w:p>
+    <w:bookmarkStart w:id="6" w:name="heading_6"/>
+    <w:p w14:paraId="B17FCB5B">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>1. 层级关系</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="6"/>
+    </w:p>
+    <w:p w14:paraId="3DE8129B">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="10"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>MCP 是底层基础</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：为上层执行层提供统一的工具调用规范，无论是 Workflow 还是 Skill，若需调用工具，均可基于 MCP 实现标准化交互。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="9DFE8BBD">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>Workflow 与 Skill 是同级执行层</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：二者均承担 &#x201C;多步骤复杂业务任务执行&#x201D; 的核心职责，属于同一技术层级，仅实现方式不同。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="7" w:name="heading_7"/>
+    <w:p w14:paraId="22DF1F34">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>2. 协同逻辑</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="7"/>
+    </w:p>
+    <w:p w14:paraId="867485C6">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="12"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>MCP 与 Workflow</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：Workflow 可基于 MCP 规范调用工具，也可直接通过平台传统接口调用工具（二者无强制绑定关系）。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2FC0780E">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="13"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>MCP 与 Skill</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：Skill 调用工具时，优先基于 MCP 规范实现交互，可最大化提升调用稳定性与兼容性（非强制绑定）。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0C9CC345">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="14"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>Workflow 与 Skill</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>：二者为 &#x201C;传统与现代、固定与灵活&#x201D; 的两种任务执行形态，可独立使用，也可在复杂业务中互补（例如：固定流程用 Workflow，灵活逻辑用 Skill 嵌套）。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="8" w:name="heading_8"/>
+    <w:p w14:paraId="D78F2A36">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="320" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:t>四、适用场景选择</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="8"/>
+    </w:p>
+    <w:bookmarkStart w:id="9" w:name="heading_9"/>
+    <w:p w14:paraId="B3119708">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>1. 优先选择 Workflow 的场景</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="9"/>
+    </w:p>
+    <w:p w14:paraId="BFD52AC5">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="15"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>业务流程</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>固定、高频、刚性</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，如：定时对账、清算、标准报表生成、固定审批流。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="FB3064A8">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="16"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>对</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>确定性、稳定性、可审计性</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>要求极高的场景，如：金融交易、财务合规、风控审核。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="040A41FB">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="17"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>不涉及复杂自然语言需求，且平台已封装足够插件的场景。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="10" w:name="heading_10"/>
+    <w:p w14:paraId="56DC01EF">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>62. 优先选择 Skill 的场景</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="10"/>
+    </w:p>
+    <w:p w14:paraId="6AE6EB96">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="18"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>业务需求</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>灵活、多变</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，需频繁迭代调整逻辑，如：个性化推荐、动态数据分析、自定义报告生成。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4B00AC64">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="19"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>需调用</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>非平台预制工具</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，如：自定义脚本、命令行工具、第三方开放接口、私有服务。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="EFCEDEA8">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="20"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>业务人员希望通过</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>自然语言直接定义任务</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，无需技术人员参与流程搭建的场景。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="11" w:name="heading_11"/>
+    <w:p w14:paraId="E381DA43">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="300" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="2"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+        </w:rPr>
+        <w:t>3. 必须落地 MCP 的场景</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="11"/>
+    </w:p>
+    <w:p w14:paraId="9B5F3360">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="21"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>存在</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>多个大模型模型</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>（如不同厂商、不同类型），需统一调用同一批工具的场景。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="F3B3803F">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="22"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>工具类型繁杂（接口、脚本、数据库、第三方服务等），需统一格式降低适配成本的场景。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="998EC4EF">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="23"/>
+        </w:numPr>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>追求</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>工具复用率</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>，避免重复开发适配的场景。</w:t>
+      </w:r>
+    </w:p>
+    <w:bookmarkStart w:id="12" w:name="heading_12"/>
+    <w:p w14:paraId="53D799F0">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="320" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:t>五、最终总结</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="12"/>
+    </w:p>
+    <w:p w14:paraId="6E890085">
+      <w:pPr>
+        <w:pStyle w:val="style0"/>
+        <w:spacing w:before="120" w:after="120" w:lineRule="auto" w:line="288"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Arial" w:cs="Arial" w:eastAsia="等线" w:hAnsi="Arial"/>
+          <w:b/>
+          <w:sz w:val="22"/>
+        </w:rPr>
+        <w:t>MCP 是 &#x201C;统一工具交互的底层规范&#x201D;，Workflow 是 &#x201C;固定流程的刚性执行引擎&#x201D;，Skill 是 &#x201C;自然语言驱动的灵活任务包&#x201D;。三者协同支撑业务：刚性稳定任务用 Workflow，灵活智能任务用 Skill，工具交互统一用 MCP，最终实现 &#x201C;高效、稳定、可扩展&#x201D; 的自动化体系。</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr>
+      <w:headerReference w:type="default" r:id="rId2"/>
+      <w:footerReference w:type="default" r:id="rId3"/>
+      <w:pgSz w:w="11905" w:h="16840" w:orient="portrait"/>
+      <w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="720" w:footer="720" w:gutter="0"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
